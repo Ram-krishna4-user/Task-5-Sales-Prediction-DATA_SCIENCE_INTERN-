@@ -14,7 +14,7 @@ The target variable is:
 
 *  **Sales**
 
-The project was completed as part of the **Data Science Internship at OASIS INFOBYTE – Task 5: Sales Prediction Using Python**.
+The project was completed as part of the **Data Science Project Series: Sales Prediction Using Python**.
 
 The main objective is to understand the relationship between advertising expenditure and sales and build regression models capable of predicting future sales.
 
@@ -533,18 +533,6 @@ Therefore, the reported performance should not automatically be interpreted as r
 * Deep Learning
 * Python
 * Research & Development
-
----
-
-#  Internship
-
-This project was completed as part of:
-
-**OASIS INFOBYTE – Data Science Internship**
-
-### Task
-
-**Task 5 – Sales Prediction Using Python**
 
 ---
 
